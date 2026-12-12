@@ -1,0 +1,23 @@
+# Roadmap
+
+- [x] 1. Project initialization
+- [x] 2. Design system
+- [x] 3. Navigation
+- [x] 4. Hero section
+- [x] 5. Interactive product preview
+- [x] 6. Integrations section
+- [x] 7. Problem and features
+- [x] 8. How it works
+- [x] 9. Pricing section
+- [x] 10. FAQ and final CTA
+  - [x] 10A. Visual enrichment
+  - [x] 10A.1. Revised blue brand direction
+  - [x] 10A.2. Color balance and button consistency
+  - [x] 10A.3. Spacing and layout density
+  - [x] 10B. FAQ and final CTA
+- [x] 11. Footer
+- [x] 12. Animation and micro-interactions
+- [x] 13. Responsive design
+- [x] 14. Design audit
+- [ ] 15. Testing and optimization
+- [ ] 16. Deployment and portfolio

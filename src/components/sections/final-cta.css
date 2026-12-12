@@ -1,0 +1,39 @@
+.final-cta {
+  background: var(--navy);
+  color: var(--surface);
+  padding-block: var(--space-section);
+}
+.final-cta > .container > .marketing-eyebrow {
+  color: var(--sky);
+  margin: 0 0 20px;
+}
+.final-cta-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 48px;
+  align-items: end;
+}
+.final-cta h2 {
+  max-width: 650px;
+  margin: 0;
+}
+.final-cta-layout > div > p {
+  color: var(--light-muted);
+  margin: 0;
+  max-width: 340px;
+}
+.final-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+.final-cta :focus-visible {
+  outline-color: var(--sky);
+}
+@media (max-width: 767px) {
+  .final-cta-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
